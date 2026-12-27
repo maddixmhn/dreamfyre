@@ -1,5 +1,7 @@
 # Dreamfyre — Portfolio Template
 
+[فارسی](README.fa.md)
+
 A modern, animated single-page portfolio template with a cinematic hero section featuring mouse-tracking image reveal, scroll-triggered animations, parallax effects, and a testimonial slider. Built with React, TypeScript, Tailwind CSS, and Vite.
 
 ## Live Demo
@@ -102,3 +104,7 @@ src/
   lib/
     utils.ts         # cn() utility for class merging
 ```
+
+## Licence
+
+[GPL-3.0](LICENSE)
